@@ -1,0 +1,33 @@
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(dmsans.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:dark;--inkt:#111;--wit:#fff}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{background:#6d6d72}body{min-height:100vh;background:linear-gradient(#0b0b0c,#2a2a2d 55%,#6d6d72);color:var(--wit);font:17px/1.5 "DM Sans",system-ui,sans-serif}
+h1,h2,.groot{font-family:Archivo,"Arial Black",sans-serif;font-weight:800;font-stretch:112%;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(38px,11vw,52px)}h2{font-size:26px}
+a{color:inherit}a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+img{display:block;width:100%;object-fit:cover}
+main{display:grid;grid-template-columns:minmax(0,1fr)}
+.foto{height:44svh;min-height:280px}
+.foto img{height:100%}
+.in{padding:28px 20px 40px;display:grid;gap:14px;align-content:start;width:100%;max-width:600px;margin:auto}
+.in>p{max-width:34em}.kop{margin-bottom:10px;display:grid;gap:8px}
+.boek{background:linear-gradient(135deg,#fff,#c9c9ce);color:var(--inkt);border-radius:16px;padding:20px;display:grid;grid-template-columns:minmax(0,36%) minmax(0,1fr);gap:16px;align-items:center;text-decoration:none}
+.omslag{filter:drop-shadow(0 6px 10px #0006)}
+.boek p{margin:6px 0 12px;font-size:16px;line-height:1.4}
+.knop{display:inline-block;background:var(--inkt);color:var(--wit);font-weight:700;padding:11px 18px;border-radius:99px;text-decoration:none}
+.rij{background:#ffffff1c;color:var(--wit);border:1px solid #ffffff40;border-radius:16px;padding:16px 20px;min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:14px;text-decoration:none;font-weight:700;font-size:18px}
+.rij small{display:block;font-weight:400;font-size:15px;color:#dcdce0}
+.rij svg{flex:none;width:22px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.terug{justify-self:start;padding:10px 0;font-weight:700}
+ul{list-style:none;padding:0}li{padding:12px 0;border-top:1px solid #ffffff55}
+.vak{background:var(--wit);color:var(--inkt);border-radius:16px;padding:22px 20px;display:grid;gap:10px;justify-items:start}
+.vak.r{background:linear-gradient(135deg,#fff,#c9c9ce)}
+@media(hover:hover){.rij:hover,.boek:hover{translate:0 -2px}}
+@media(min-width:860px){main{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.foto{height:100vh;position:sticky;top:0}.in{padding:56px 40px;margin:auto}}
+@media(prefers-reduced-motion:no-preference){.rij,.boek{transition:translate .15s}}
+.boek.test{grid-template-columns:minmax(0,1fr)}.noot{font-size:15px}
+@media(max-width:859px){.foto{margin-bottom:-60px}.foto img{-webkit-mask:linear-gradient(#000 55%,transparent 97%);mask:linear-gradient(#000 55%,transparent 97%)}.in{position:relative}}
+.boek .knop{font-size:16px;padding:12px 14px;white-space:nowrap}
+@media(min-width:860px){.foto{margin-right:-40px}.foto img{-webkit-mask:linear-gradient(90deg,#000 66%,transparent);mask:linear-gradient(90deg,#000 66%,transparent)}.in{position:relative}}
