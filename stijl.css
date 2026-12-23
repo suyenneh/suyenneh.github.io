@@ -31,3 +31,4 @@ ul{list-style:none;padding:0}li{padding:12px 0;border-top:1px solid #ffffff55}
 @media(max-width:859px){.foto{margin-bottom:-60px}.foto img{-webkit-mask:linear-gradient(#000 55%,transparent 97%);mask:linear-gradient(#000 55%,transparent 97%)}.in{position:relative}}
 .boek .knop{font-size:16px;padding:12px 14px;white-space:nowrap}
 @media(min-width:860px){.foto{margin-right:-40px}.foto img{-webkit-mask:linear-gradient(90deg,#000 66%,transparent);mask:linear-gradient(90deg,#000 66%,transparent)}.in{position:relative}}
+.rollen{margin-top:8px}.rollen li{padding:9px 0;font-weight:700}
